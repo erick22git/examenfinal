@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LAB205-16\\source\\repos\\operadorr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF1723B0-D1C5-461E-A276-8FE56A826EFD}|operadorr\\operadorr.csproj|C:\\Users\\LAB205-16\\source\\repos\\operadorr\\operadorr\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF1723B0-D1C5-461E-A276-8FE56A826EFD}|operadorr\\operadorr.csproj|solutionrelative:operadorr\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF1723B0-D1C5-461E-A276-8FE56A826EFD}|operadorr\\operadorr.csproj|C:\\Users\\LAB205-16\\source\\repos\\operadorr\\operadorr\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF1723B0-D1C5-461E-A276-8FE56A826EFD}|operadorr\\operadorr.csproj|solutionrelative:operadorr\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\LAB205-16\\source\\repos\\operadorr\\operadorr\\Form1.cs",
+              "RelativeDocumentMoniker": "operadorr\\Form1.cs",
+              "ToolTip": "C:\\Users\\LAB205-16\\source\\repos\\operadorr\\operadorr\\Form1.cs",
+              "RelativeToolTip": "operadorr\\Form1.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T22:25:44.492Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\LAB205-16\\source\\repos\\operadorr\\operadorr\\Form1.cs",
+              "RelativeDocumentMoniker": "operadorr\\Form1.cs",
+              "ToolTip": "C:\\Users\\LAB205-16\\source\\repos\\operadorr\\operadorr\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "operadorr\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T22:25:35.21Z",
+              "EditorCaption": " [Dise\u00F1o]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

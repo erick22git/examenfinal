@@ -1,0 +1,9 @@
+C:\Users\LAB205-16\source\repos\operadorr\operadorr\bin\Debug\operadorr.exe.config
+C:\Users\LAB205-16\source\repos\operadorr\operadorr\bin\Debug\operadorr.exe
+C:\Users\LAB205-16\source\repos\operadorr\operadorr\bin\Debug\operadorr.pdb
+C:\Users\LAB205-16\source\repos\operadorr\operadorr\obj\Debug\operadorr.csproj.AssemblyReference.cache
+C:\Users\LAB205-16\source\repos\operadorr\operadorr\obj\Debug\operadorr.Properties.Resources.resources
+C:\Users\LAB205-16\source\repos\operadorr\operadorr\obj\Debug\operadorr.csproj.GenerateResource.cache
+C:\Users\LAB205-16\source\repos\operadorr\operadorr\obj\Debug\operadorr.csproj.CoreCompileInputs.cache
+C:\Users\LAB205-16\source\repos\operadorr\operadorr\obj\Debug\operadorr.exe
+C:\Users\LAB205-16\source\repos\operadorr\operadorr\obj\Debug\operadorr.pdb
